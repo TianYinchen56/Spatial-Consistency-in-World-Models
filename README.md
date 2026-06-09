@@ -2,9 +2,9 @@
 
 # Spatial Consistency in Generative World Models
 
-[![GitHub stars](https://img.shields.io/github/stars/TianYinchen56/Spatial-Consistency-in-World-Models?style=social)](https://github.com/TianYinchen56/Spatial-Consistency-in-World-Models/stargazers)
-[![License](https://img.shields.io/github/license/TianYinchen56/Spatial-Consistency-in-World-Models)](./LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](./CONTRIBUTING.md)
+[![GitHub Stars](https://img.shields.io/badge/GitHub-Star_this_repo-181717?logo=github)](https://github.com/TianYinchen56/Spatial-Consistency-in-World-Models/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/TianYinchen56/Spatial-Consistency-in-World-Models/pulls)
 
 A curated collection of works on **Spatial Consistency in Generative World Models**, focusing on how video/image generation models maintain 3D-consistent worlds across camera movements, long-range exploration, and revisitation.
 
@@ -33,12 +33,12 @@ A curated collection of works on **Spatial Consistency in Generative World Model
 - [Camera Control (Stage 0)](#camera-control)
 - [Explicit Geometric Cache (Stage 1)](#explicit-geometric-cache)
 - [Implicit Geometry Internalization (Stage 2)](#implicit-geometry-internalization)
-- [Long-term Memory (Stage 3)](#long-term-memory)
-- [Post-training 3D Alignment (Stage 4)](#post-training-3d-alignment)
+- [Long-term Memory (Stage 3-A)](#long-term-memory)
+- [Post-training 3D Alignment (Stage 3-B)](#post-training-3d-alignment)
 - [Evaluation & Benchmarks](#evaluation--benchmarks)
 - [Geometry Foundation Models (Upstream)](#geometry-foundation-models)
 
-> **Last Updated:** 2026-05-29
+> **Last Updated:** 2026-06-09
 
 ---
 
@@ -56,7 +56,7 @@ A curated collection of works on **Spatial Consistency in Generative World Model
 - **GEN3C**, "GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control". [![arXiv](https://img.shields.io/badge/arXiv-2503.03751-b31b1b.svg)](https://arxiv.org/abs/2503.03751) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/nv-tlabs/GEN3C)
 - **TrajectoryCrafter**, "TrajectoryCrafter: Redirecting Camera Trajectory for Monocular Videos via Diffusion Models". [![arXiv](https://img.shields.io/badge/arXiv-2503.05638-b31b1b.svg)](https://arxiv.org/abs/2503.05638) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/TrajectoryCrafter/TrajectoryCrafter)
 - **Voyager**, "Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation". [![arXiv](https://img.shields.io/badge/arXiv-2506.04225-b31b1b.svg)](https://arxiv.org/abs/2506.04225) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager)
-- **DeepVerse**, "DeepVerse: 4D Autoregressive Video Generation as a World Model". [![arXiv](https://img.shields.io/badge/arXiv-2506.01103-b31b1b.svg)](https://arxiv.org/abs/2506.01103)
+- **DeepVerse**, "DeepVerse: 4D Autoregressive Video Generation as a World Model". [![arXiv](https://img.shields.io/badge/arXiv-2506.01103-b31b1b.svg)](https://arxiv.org/abs/2506.01103) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/SOTAMak1r/DeepVerse)
 - **InSpatio-World**, "InSpatio-World: Real-Time 4D World Simulator with Spatial Prior". [![arXiv](https://img.shields.io/badge/arXiv-2604.07209-b31b1b.svg)](https://arxiv.org/abs/2604.07209) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/inspatio/inspatio-world)
 
 ---
@@ -66,23 +66,23 @@ A curated collection of works on **Spatial Consistency in Generative World Model
 
 - **JOG3R**, "JOG3R: Towards 3D-Consistent Video Generators". [![arXiv](https://img.shields.io/badge/arXiv-2501.01409-b31b1b.svg)](https://arxiv.org/abs/2501.01409)
 - **Geometry Forcing**, "Geometry Forcing for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2507.07982-b31b1b.svg)](https://arxiv.org/abs/2507.07982) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/CIntellifusion/GeometryForcing)
-- **FantasyWorld**, "Geometry-Consistent World Modeling via Unified Video and 3D Prediction". [![arXiv](https://img.shields.io/badge/arXiv-2509.21657-b31b1b.svg)](https://arxiv.org/abs/2509.21657)
-- **VGGT-World**, "Transforming VGGT into an Autoregressive Geometry World Model". [![arXiv](https://img.shields.io/badge/arXiv-2603.12655-b31b1b.svg)](https://arxiv.org/abs/2603.12655)
+- **FantasyWorld**, "Geometry-Consistent World Modeling via Unified Video and 3D Prediction". [![arXiv](https://img.shields.io/badge/arXiv-2509.21657-b31b1b.svg)](https://arxiv.org/abs/2509.21657) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/Fantasy-AMAP/fantasy-world)
+- **VGGT-World**, "Transforming VGGT into an Autoregressive Geometry World Model". [![arXiv](https://img.shields.io/badge/arXiv-2603.12655-b31b1b.svg)](https://arxiv.org/abs/2603.12655) [![GitHub](https://img.shields.io/badge/GitHub-Project-blue)](https://github.com/SimonSun0810/VGGT-World)
 - **LFG**, "Geometry-Motion-Aware Video-Centric Foundation World Model". [![arXiv](https://img.shields.io/badge/arXiv-2602.22091-b31b1b.svg)](https://arxiv.org/abs/2602.22091)
 
 ---
 
 ## Long-term Memory
-> Stage 3: The world must be revisitable — walk far away and come back to the same layout.
+> Stage 3-A: The world must be revisitable — walk far away and come back to the same layout.
 
-- **WorldMem**, "Long-term Consistent World Simulation with Memory". [![arXiv](https://img.shields.io/badge/arXiv-2504.12369-b31b1b.svg)](https://arxiv.org/abs/2504.12369)
+- **WorldMem**, "Long-term Consistent World Simulation with Memory". [![arXiv](https://img.shields.io/badge/arXiv-2504.12369-b31b1b.svg)](https://arxiv.org/abs/2504.12369) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/xizaoqu/WorldMem)
 - **WorldPack**, "Compressed Memory Improves Spatial Consistency in Video World Modeling". [![arXiv](https://img.shields.io/badge/arXiv-2512.02473-b31b1b.svg)](https://arxiv.org/abs/2512.02473)
 - **WorldCam**, "Interactive Autoregressive 3D Gaming Worlds with Camera Pose". [![arXiv](https://img.shields.io/badge/arXiv-2603.16871-b31b1b.svg)](https://arxiv.org/abs/2603.16871) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/cvlab-kaist/WorldCam)
 
 ---
 
 ## Post-training 3D Alignment
-> Stage 4: Use 3D consistency metrics as explicit optimization objectives (RL/RFT reward).
+> Stage 3-B: Use 3D consistency metrics as explicit optimization objectives (RL/RFT reward).
 
 - **World-R1**, "Reinforcing 3D Constraints for Text-to-Video Generation". [![arXiv](https://img.shields.io/badge/arXiv-2604.24764-b31b1b.svg)](https://arxiv.org/abs/2604.24764) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/microsoft/World-R1)
 
